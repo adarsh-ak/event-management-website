@@ -1,0 +1,235 @@
+/* -----------------------------Background image---------------------------- */
+body{
+    background-image: url("background.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+/* Styling of Navigation bar */
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(235, 23, 58);
+}
+li{
+    float:left;
+}
+li a{
+    display: block;
+    color: white;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+img{
+    width: 45px;
+    border: 2px solid white;
+
+}
+
+li a:hover{
+    background-color: #111;
+}
+
+.login{
+    float: right;
+}
+
+/* styling images */
+          
+.content1{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+}
+.content2{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+
+
+}
+.content3{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+
+
+}
+.content4{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+
+
+}
+.content5{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+}
+.content6{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+
+}
+.content7{
+    border:5px solid black;
+    background-color: rgb(235, 23, 58);
+    margin:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+
+}
+.content1 img{
+    width: 200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    margin-top:5px
+}
+.content2 img{
+    width: 200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    margin-top:5px
+}
+.content3 img{
+    width: 200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    margin-top:5px
+}
+.content4 img{
+    width: 200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    margin-top:5px
+}
+.content5 img{
+    width: 200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    margin-top:5px
+}
+.content6 img{
+    width: 200px;
+    height:200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    margin-top:5px
+}
+.content7 img{
+    width: 200px;
+    float:right;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 4px;
+    
+}
+.blogbox{
+    background-color: rgb(235, 23, 58);
+    display: felx;
+    justify-content: space-between;
+}
+
+.blogbox h1{
+    color:#111;
+}
+
+.blogwriting{
+    text-align: center;
+    color: black;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.blogwriting button{
+    width:100px;
+    flex-basis: 48%;
+    background: rgb(235, 23, 58);
+    color: #fff;
+    height: 40px;
+    border-radius: 20px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    transition: background 1s;
+    font-size: 15px;
+    font-family: cursive;
+}
+
+.footer{
+    background-color: white;
+    text-align: center;
+}
+
+
+.socialicons img{
+    width:40px;
+    height: 50px;
+}
+
+footer{
+    display: flex;
+    background-color: white;
+    opacity: 0.2;
+    height: 300px;
+}
+  
+footer:hover{
+    opacity: 1;
+}
+  
+.footercontent{
+    width: 100%;
+    padding: 70px 30px 20px;
+    text-align: center;
+}
+  
+.socialicons{
+    text-decoration: none;
+    padding: 10px;
+    margin:10px;
+    border-radius: 50%;
+}
+  
+.socialicons a:hover{
+    color:white;
+    transition: 0.5s;
+}

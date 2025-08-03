@@ -1,0 +1,185 @@
+/* -----------------------------Background image---------------------------- */
+body{
+    background-image: linear-gradient(rgba(0,0,50,0.4),rgba(0,0,50,0.4)),url("background.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+/* Styling of Navigation bar */
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(235, 23, 58);
+}
+li{
+    float:left;
+}
+li a{
+    display: block;
+    color: white;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+img{
+    width: 45px;
+    border: 2px solid white;
+
+}
+
+li a:hover{
+    background-color: #111;
+}
+
+.login{
+    float: right;
+}
+
+.head{
+    text-align: center;
+    font-family: cursive;
+    color: white;
+}
+
+.head img{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+    border:5px solid white;
+}
+
+.form-box{
+    width:90%;
+    max-width:450px;
+    margin: 30px;
+    position: relative;
+    top:50%;
+    left: 30%;
+    border:2px solid white;
+    text-align: center;
+    background-color: white;
+    padding: 50px 60px 70px;
+}
+
+.form-box h1{
+    font-size: 30px;
+    margin-bottom: 60px;
+    color: rgb(235, 23, 58);
+    font-family: cursive;
+    position: relative;
+}
+
+.form-box h1::after{
+    content: '';
+    width: 30px;
+    height: 4px;
+    border-radius: 3px;
+    background: rgb(235, 23, 58);
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.input-field{
+    background-color: #eaeaea;
+    margin: 15px 0;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+}
+
+input{
+    width:100%;
+    background: transparent;
+    border:0;
+    outline: 0;
+    padding: 18px 15px;
+}
+
+.input-field img{
+    margin-left: 15px;
+    width: 30px;
+    height: 30px;
+    border:0px solid #eaeaea;
+}
+
+form p{
+    text-align: left;
+    font-size: 13px;
+    font-family: cursive;
+}
+
+form p a{
+    text-decoration: none;
+    color: rgb(235, 23, 58);
+}
+
+.btn-field{
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+}
+.btn-field button{
+    flex-basis: 48%;
+    background: rgb(235, 23, 58);
+    color: #fff;
+    height: 40px;
+    border-radius: 20px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    transition: background 1s;
+    font-size: 15px;
+    font-family: cursive;
+}
+
+.input-group{
+    height: 280px;
+
+}
+
+.footer{
+    background-color: white;
+    text-align: center;
+}
+
+
+.socialicons img{
+    width:40px;
+    height: 50px;
+}
+
+footer{
+    display: flex;
+    background-color: white;
+    opacity: 0.2;
+    height: 300px;
+}
+  
+footer:hover{
+    opacity: 1;
+}
+  
+.footercontent{
+    width: 100%;
+    padding: 70px 30px 20px;
+    text-align: center;
+}
+  
+.socialicons{
+    text-decoration: none;
+    padding: 10px;
+    margin:10px;
+    border-radius: 50%;
+}
+  
+.socialicons a:hover{
+    color:white;
+    transition: 0.5s;
+}
